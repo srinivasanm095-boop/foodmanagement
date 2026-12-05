@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Online Food Management System</h1>
+
+    <h2>Add Food Item</h2>
+
+    <form id="foodForm">
+
+        <input type="hidden" id="foodId">
+
+        <input type="text" id="foodName" placeholder="Food Name" required>
+
+        <input type="text" id="category" placeholder="Category" required>
+
+        <input type="number" id="price" placeholder="Price" required>
+
+        <textarea id="description" placeholder="Description"></textarea>
+
+        <label>
+            <input type="checkbox" id="isAvailable" checked>
+            Available
+        </label>
+
+        <button type="submit" id="submitBtn">Add Food</button>
+
+        <button type="button" onclick="resetForm()">Cancel</button>
+
+    </form>
+
+    <h2>Food Items</h2>
+
+    <button onclick="getFoods()">Refresh List</button>
+
+    <p id="message"></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Description</th>
+                <th>Available</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="foodTable"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
